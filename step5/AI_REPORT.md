@@ -5,6 +5,7 @@
 ## Prompts
 - Lab 12 тапсырмасын орындауға көмек сұрадым
 
+
 ## Verification
 - TypeScript қателерін тексердім
 - SafeAreaProvider App.tsx-та жоғарыда тұрғанын тексердім
