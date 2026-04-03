@@ -5,6 +5,7 @@
 
 ## Responsive Design Implementation
 
+
 ### GridLayout
 - `useWindowDimensions` арқылы itemWidth динамикалық есептеледі
 - Кез келген columns санын қолдайды (default: 2)
