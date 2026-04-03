@@ -2,6 +2,7 @@
 
 **Tool:** Claude (Anthropic)
 
+
 ## Prompts
 - Lab 12 тапсырмасын орындауға көмек сұрадым
 
