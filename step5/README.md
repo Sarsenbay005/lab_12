@@ -1,6 +1,5 @@
 # Project 2 — Step 5: Styling & Responsive Layouts
 
-**Name:** Avdanov Bigazy 
 **Date:** 2026-04-03
 
 ## Responsive Design Implementation
